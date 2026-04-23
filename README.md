@@ -8,7 +8,7 @@ Documentation is generated with QDoc and the Qt's offline templates with minor t
 
 ![Trading](./doc/images/charts-trading.png "Trading")
 
-![Line Area](./doc/images/charts-trading.png "Line Area")
+![Line Area](./doc/images/charts-linearea.png "Line Area")
 
 ## Videos made during development ##
 * [Overview](https://www.youtube.com/watch?v=pXSUQIV_oxE)
