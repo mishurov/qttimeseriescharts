@@ -1,0 +1,42 @@
+// Copyright (C) 2026 Alexander Mishurov
+// SPDX-License-Identifier: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+/*!
+    \module QtTimeSeriesCharts
+
+    \title Qt Time Series Charts C++ Classes
+
+    \brief C++ classes for the Qt Time Series Charts API.
+
+    The Qt Time Series Charts functionality can be accessed via these C++ classes.
+*/
+
+/*!
+    \qmlmodule QtTimeSeriesCharts
+
+    \title Qt Time Series Charts QML Types
+
+    \brief QML types for the Qt Time Series Charts API.
+
+    The Qt Time Series Charts functionality can be accessed via these QML types.
+*/
+
+/*!
+    \page cmake.html
+
+    \title CMake Documentation
+
+    The Qt Time Series Charts build instruction with CMake can be found in
+    README files of the repository.
+
+    \l {https://doc.qt.io/qt-6/cmake-manual.html} {Qt CMake documentation}
+*/
+
+/*!
+    \page qmake.html
+
+    The Qt Time Series Charts module doesn't include any qmake project files
+    and can be built only with \l {CMake Documentation} {CMake}.
+
+    \l {https://doc.qt.io/qt-6/qmake-manual.html} {Qt qmake documentation}
+*/

@@ -1,0 +1,26 @@
+div.indexLogos {
+  margin-top: 8px;
+  display: flex;
+  column-gap: 10px;
+}
+
+div.indexLogos > p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+div.indexLogos > p > a:before {
+  content: ""
+}
+
+div.indexLogos > p > a > img {
+  max-width: 100px;
+}
+
+div.indexCharts > p > a > img {
+  max-width: 800px;
+}
+
+div.examplesScreenshot > p.centerAlign > img {
+  max-width: 650px;
+}

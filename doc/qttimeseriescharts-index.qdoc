@@ -1,0 +1,64 @@
+// Copyright (C) 2026 Alexander Mishurov
+// SPDX-License-Identifier: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+/*!
+    \title Qt Time Series Charts
+    \page index.html
+    \brief Provides functionality for Time Series charts.
+
+    \div {class="indexLogos"}
+        \l {http://doc.qt.io/qt-6} {\inlineimage qtimeseriescharts.png}
+        \l {https://github.com/mishurov/terminal} {\inlineimage blackfriars.png}
+    \enddiv
+
+    \list
+        \li \l {Qt Time Series Charts Examples} {Examples}
+        \li \l [QML] {Qt Time Series Charts QML Types} {QML Types}
+        \li \l [CPP] {Qt Time Series Charts C++ Classes} {C++ Classes}
+    \endlist
+
+    The Qt Time Series Charts module enables you to create interactive charts
+    visualising time series data in QML.
+
+    It is intended to use in
+    \l {https://github.com/mishurov/terminal} {Blackfriars} project
+    for visualising financial time series data via
+    \l {https://doc.qt.io/qt-6/topics-graphics.html}
+    {Qt's Rendering Hardware Interface (RHI)}
+    with fallback to software rendering if RHI isn't possible
+    on a target platform.
+
+    It adopts some concepts and ideas from 
+    \l {https://www.tradingview.com/lightweight-charts} {TradingView's Lightweight Charts™}
+    to interpret time not as a continious variable but as a series of discrete values that can be arranged in ascending order. It also uses some terminology from Lightweight Charts™.
+
+    The module is a native QML module, all renderable items inferit \l [CPP] {QQuickPaintedItem}.
+
+    The module provides basic renderable items, a simple tabular
+    model and model mappers that connect renderable series to corresponding models
+    containing time series data. By default the series create their mappers and connect
+    pre-configured models, instances of the module's \l [CPP] {QSimpleTableModel}. In theory
+    mappers can use any subclass of \l [CPP] {QAbstractItemModel}, including proxy models.
+
+    \div {class="indexCharts"}
+        \image charts-trading.png {Charts Trading}
+        \image charts-linearea.png {Charts Line Area}
+    \enddiv
+
+    \section1 Using the Module
+
+    \section2 QtTimeSeriesCharts QML API
+
+    \include {module-use.qdocinc} {using the qml api} {QtTimeSeriesCharts}
+    \l [QML] {QtTimeSeriesCharts} {QML Reference}
+
+    \section2 QtTimeSeriesCharts C++ API
+
+    \include {module-use.qdocinc} {using the c++ api}
+    \l [CPP] {QtTimeSeriesCharts} {C++ Reference}
+
+    \section1 Examples
+    A brief description of the
+    \l {Qt Time Series Charts Examples} {examples}
+    provided for this module.
+*/

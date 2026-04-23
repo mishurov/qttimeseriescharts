@@ -1,0 +1,56 @@
+body {
+  font: normal 400 15.5px/1.2 'Titillium Web';
+  font-family: 'Titillium Web', Arial, Helvetica, sans-serif;
+}
+
+div.navigationbar {
+  height: 24px;
+}
+
+div.navigationbar > ul > li:first-child {
+  display: none;
+}
+
+div.navigationbar > ul > li > a {
+  background: none;
+  padding-right: 0;
+}
+
+div.navigationbar > ul > li > a::after {
+  content: " \203A";
+  color: grey;
+}
+
+p.naviNextPrevious {
+  top: unset;
+}
+
+div.descr {
+  margin: 0;
+}
+
+div.content {
+  margin-left: 3px;
+  margin-right: 3px;
+}
+
+table {
+  font-size: 15.5px;
+}
+
+table tr:last-child > td {
+  border-bottom: none;
+}
+
+pre {
+  font-family: 'Roboto Mono';
+  font-size: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  h2:target,
+  h3.fn:target,
+  table tr:target {
+    background-color: #4f4a38;
+  }
+}

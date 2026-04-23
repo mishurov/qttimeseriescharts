@@ -1,0 +1,92 @@
+include($QT_INSTALL_DOCS/global/qt-module-defaults-offline.qdocconf)
+
+project = QtTimeSeriesCharts
+description = Qt Time Series Charts Reference Documentation
+version = $QT_VERSION
+buildversion = Qt Time Series Charts | GPLv3
+moduleheader = qttimeseriescharts.h
+
+sourcedirs = ./ ../src
+headerdirs += ../src
+imagedirs += ./images ./template/images
+
+exampledirs += \
+    $QT_INSTALL_DOCS/global/includes
+
+includepaths += \
+    -I . \
+    -I ../src \
+    -I $QT_INSTALL_HEADERS
+
+indexes += \
+    $QT_INSTALL_DOCS/qtcore/qtcore.index \
+    $QT_INSTALL_DOCS/qtgui/qtgui.index \
+    $QT_INSTALL_DOCS/qtsql/qtsql.index \
+    $QT_INSTALL_DOCS/qtqml/qtqml.index \
+    $QT_INSTALL_DOCS/qtquick/qtquick.index \
+    $QT_INSTALL_DOCS/qtquickcontrols/qtquickcontrols.index
+
+qhp.projects = QtTimeSeriesCharts
+
+qhp.QtTimeSeriesCharts.file = qttimeseriescharts.qhp
+qhp.QtTimeSeriesCharts.namespace = org.qt-project.qttimeseriescharts.$QT_VERSION_TAG
+qhp.QtTimeSeriesCharts.virtualFolder = qttimeseriescharts
+qhp.QtTimeSeriesCharts.indexTitle = Qt Time Series Charts
+qhp.QtTimeSeriesCharts.indexRoot =
+
+navigation.landingpage = Qt Time Series Charts
+navigation.cppclassespage = Qt Time Series Charts C++ Classes
+navigation.qmltypespage = Qt Time Series Charts QML Types
+
+# Autogenerate navigation linking based on "Qt Time Series Charts module topics":
+navigation.toctitles = "Qt Time Series Charts module topics"
+navigation.toctitles.inclusive = false
+
+outputformats = HTML
+
+HTML.scripts = \
+    template/scripts/module.js \
+    template/scripts/prettify.js
+
+HTML.stylesheets += \
+    template/style/content.css \
+    template/style/module.css \
+    template/style/fonts.css \
+    template/fonts/RobotoMono-Regular.ttf \
+    template/fonts/RobotoMono-Bold.ttf \
+    template/fonts/TitilliumWeb-Regular.ttf \
+    template/fonts/TitilliumWeb-Italic.ttf \
+    template/fonts/TitilliumWeb-ExtraLight.ttf \
+    template/fonts/TitilliumWeb-ExtraLightItalic.ttf \
+    template/fonts/TitilliumWeb-Light.ttf \
+    template/fonts/TitilliumWeb-LightItalic.ttf \
+    template/fonts/TitilliumWeb-SemiBold.ttf \
+    template/fonts/TitilliumWeb-SemiBoldItalic.ttf \
+    template/fonts/TitilliumWeb-Bold.ttf \
+    template/fonts/TitilliumWeb-BoldItalic.ttf \
+    template/fonts/TitilliumWeb-Black.ttf
+
+HTML.extraimages += \
+    images/qtimeseriescharts.png \
+    images/blackfriars.png \
+    images/charts-linearea.png \
+    images/examples-o1.png \
+    images/examples-o2.png \
+    images/examples-l1.png \
+    images/examples-l2.png \
+    images/examples-r1.png \
+    images/examples-r2.png \
+    images/examples-r3.png \
+    images/examples-r4.png \
+    template/images/favicon.svg
+
+HTML.headerstyles += \
+    "<link rel=\"stylesheet\" type=\"text/css\" href=\"style/offline-dark.css\" media=\"(prefers-color-scheme: dark)\"/>\n" \
+    "<link rel=\"stylesheet\" type=\"text/css\" href=\"style/fonts.css\"/>\n" \
+    "<link rel=\"stylesheet\" type=\"text/css\" href=\"style/module.css\"/>\n" \
+    "<link rel=\"stylesheet\" type=\"text/css\" href=\"style/content.css\"/>\n" \
+    "<link rel=\"icon\" href=\"images/favicon.svg\">"
+
+HTML.footer += \
+    "<script type=\"text/javascript\" src=\"scripts/prettify.js\"></script>\n" \
+    "<script type=\"text/javascript\" src=\"scripts/module.js\"></script>"

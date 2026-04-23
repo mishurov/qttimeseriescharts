@@ -1,0 +1,124 @@
+// Copyright (C) 2026 Alexander Mishurov
+// SPDX-License-Identifier: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+/*!
+    \page qttimeseriescharts-examples.html
+
+    \title Qt Time Series Charts Examples
+
+    \brief Examples of using the Qt Time Series Charts.
+
+    The project with example is located in the \c {examples/} diretory.
+    it is a single application with several sections. The QML files with
+    the examples are located in the \c {examples/Charts/} directory, they
+    also use helper components in \c {examples/Charts/Auxiliary/} directory.
+
+    The module itself provides only basic renderable items it makes the
+    module more flexible and customisable.
+
+    \section1 Overview
+
+    \section2 Trading chart with flickable interaction and resizable panes
+    \c {examples/Charts/Intro.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-o1.png} {Intro}
+    \enddiv
+    A trading chart, it uses \l [QtQuick.Controls] {SplitView} for
+    resizable panes and shows several series stacked over each other
+    or overlaid, some customisable options for candlesticks.
+
+    \section2 Color data, dash patterns, n-gons, rounded corners, area with baseline, custom grid and axis position
+    \c {examples/Charts/Colorful.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-o2.png} {Colorful}
+    \enddiv
+    Stacked charts inside \l [QtQuick.Controls] {SplitView} for
+    resizable panes. NGons aligned with chart points, customisable stroke,
+    smoothed colour taken from \l [QML] {ColorSeries} data and represented
+    as line or area. Axes with custom options for grids, borders, etc.
+
+    \section1 Layouts
+
+    \section2 Shared axes, custom axis labels formatter
+    \c {examples/Charts/Four.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-l1.png} {Four}
+    \enddiv
+    Charts organised in \l [QtQuick.Layouts] {GridLayout}, value axis and
+    time axis instances shared horizontally and vertically between
+    corresponding charts. Axes use custom JavaScript function to format labels.
+
+    \section2 Scale modes, multiple axes event handling
+    \c {examples/Charts/Scales.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-l2.png} {Scales}
+    \enddiv
+    Pointer and wheel event handlers resize several charts at once.
+    ValueAxis instances show different scaling modes.
+
+    \section1 Rendering
+
+    \section2 Candles, band, histogram, custom grid lines for axes
+    \c {examples/Charts/Candles.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-r1.png} {Candles}
+    \enddiv
+    \l [QML] {BandSeries} with custom stroke, two instances of
+    \l [QML] {ValueAxis}, located at the left and right sides of the chart
+    and connected to different series. 
+    \l [QML] {OhlcSeries} and \l [QML] {ColorSeries} represented as histogram.
+
+    \section2 Lines, area, stepped, dash patterns, base value, ngons on hover
+    \c {examples/Charts/Area.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-r2.png} {Area}
+    \enddiv
+    Various configurations for LineRepresentation and AreaRepresentation,
+    NGons aligned with series points on hover.
+
+    \section2 Histogram, custom stroke, color data, smoothed colors
+    \c {examples/Charts/Histogram.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-r3.png} {Histogram}
+    \enddiv
+    Various configurations for HistogramRepresentation.
+
+    \section2 Light and dark themes, custom colors, font, axis lines, candles
+    \c {examples/Charts/Themes.qml}
+    \div {class="examplesScreenshot"}
+        \image {examples-r4.png} {Themes}
+    \enddiv
+    Customisable colours for background, representations and axis lines,
+    customisable font, axis lines with different width, custom stroke for candlesticks.
+
+    \section1 Fluidity
+
+    \section2 Spring animation on pan, return to bounds, flickable pane
+    \c {examples/Charts/Panning.qml}
+
+    Panning with spring animation using \l [QtQuick] {SpringAnimation}.
+    A chart inside a \l [QtQuick] {Flickable}.
+
+    \section2 Data change animation, autoscale animation
+    \c {examples/Charts/Animating.qml}
+
+    Customisable animation on adding or removing data, autoscale animation,
+    smooth transition of the last value when it changes.
+
+    \section1 Data
+
+    \section2 Data manipulation via model
+    \c {examples/Charts/Model.qml}
+
+    Shows how to use \l [QML] {SimpleTableModel} methods to manipulate time series data.
+
+    \section2 Date range selection, updating model from C++/Python
+    \c {examples/Charts/Range.qml},
+    \c {examples/Charts/External.qml}
+
+    The left chart, \c {Range.qml}, shows how to set date range via
+    \l [QtQuick.Controls] {TextField}. The right chart, \c {External.qml},
+    shows how data is updated by \l [CPP] {QSimpleTableModel} methods 
+    from backend written in C++ or Python via Python binding.
+*/
+
